@@ -19,6 +19,7 @@ En esta práctica se ha llevado a cabo el despliegue de una máquina virtual en 
 practica-04/
 ├── images/
 ├── ExportedEstimate.xlsx
+├── README.md
 ├── Practica 04 - Desplegar un recurso real y medir su coste en Azure.pdf
 └── vm-practica04-noelia24_key.pem
 ```
@@ -29,4 +30,4 @@ practica-04/
 
 * **Practica 04 - Desplegar un recurso real y medir su coste en Azure.pdf:** El documento principal con la explicación paso a paso de la práctica y los resultados.
 
-* **vm-practica04-noelia24_key.pem:* El archivo de clave privada necesario para poder entrar a la máquina virtual desde nuestro equipo.
+* **vm-practica04-noelia24_key.pem:** El archivo de clave privada necesario para poder entrar a la máquina virtual desde nuestro equipo.
