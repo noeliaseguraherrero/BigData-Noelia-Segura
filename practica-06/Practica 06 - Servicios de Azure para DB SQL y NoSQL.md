@@ -1,6 +1,6 @@
-**Practica 06 - Servicios de Azure para DB SQL y NoSQL**
+# **Practica 06 - Servicios de Azure para DB SQL y NoSQL**
 
-- **Ejercicio 1: Exploración de servicios de base de datos relacionales de Azure.**
+## **Ejercicio 1: Exploración de servicios de base de datos relacionales de Azure.**
 
 - **Provision an Azure SQL Database resource.**
 
@@ -60,7 +60,7 @@
 
 5. Cerramos el editor de consultas en el portal de Azure tras finalizar las comprobaciones.
 
-- **Ejercicio 2: Exploración de Azure Storage.**
+## **Ejercicio 2: Exploración de Azure Storage.**
 
 - **Provision an Azure Storage account.**
 
@@ -142,7 +142,7 @@
 
 4. Cerramos los paneles de conexión y regresamos a la vista principal de recursos compartidos de archivos.
 
-- **Ejercicio 3: Exploración de Azure Cosmos DB.**
+## **Ejercicio 3: Exploración de Azure Cosmos DB.**
 
 - **Create a Cosmos DB account.**
 
