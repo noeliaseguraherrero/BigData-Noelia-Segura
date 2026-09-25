@@ -1,4 +1,4 @@
-**Practica 04 - Desplegar un recurso real y medir su coste en Azure**
+# Practica 04 - Desplegar un recurso real y medir su coste en Azure
 
 - **Sección 1 --- Escenario**
 
