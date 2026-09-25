@@ -14,5 +14,10 @@
 *   **Tecnologías:** Microsoft Fabric, Databricks, AWS, GCP, Open Source, Delta Lake, Purview.
 *   **Contenido principal:** Documento PDF con la resolución detallada de los bloques teóricos, arquitecturas en capas (Medallón), esquemas en estrella y el test de repaso de conceptos.
 
+### [Práctica 06: Servicios de Azure para DB SQL y NoSQL](./practica-06/)
+*   **Resumen:** Creación y gestión de bases de datos relacionales con Azure SQL Database, exploración de almacenamiento en la nube mediante Blob Storage y Data Lake Gen2, configuración de recursos compartidos con Azure Files, y despliegue de bases de datos NoSQL orientadas a documentos usando Azure Cosmos DB.
+*   **Tecnologías:** Azure SQL Database, Azure Storage, Data Lake Gen2, Azure Files, Azure Cosmos DB (NoSQL), SQL, JSON.
+*   **Contenido principal:** Documento PDF y Markdown con la práctica paso a paso, scripts de prueba (JSON) y consultas SQL/NoSQL.
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
