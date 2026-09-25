@@ -10,7 +10,10 @@ Todo el trabajo está metido en mi carpeta principal de la asignatura `BigData-N
 
 ```text
 📁 practica-05
- └── 📄 Practica 05 - Roles y servicios de datos de Azure.pdf
+ ├── 📁 images
+ ├── 📄 Practica 05 - Roles y servicios de datos de Azure.pdf
+ ├── 📄 Practica 05 - Roles y servicios de datos de Azure.md
+ └── 📄 README
  ```
 
 ## ¿Qué incluye el documento?

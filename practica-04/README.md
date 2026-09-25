@@ -21,6 +21,7 @@ practica-04/
 ├── ExportedEstimate.xlsx
 ├── README.md
 ├── Practica 04 - Desplegar un recurso real y medir su coste en Azure.pdf
+├── Practica 04 - Desplegar un recurso real y medir su coste en Azure.md
 └── vm-practica04-noelia24_key.pem
 ```
 ## Contenido de los archivos
@@ -28,6 +29,6 @@ practica-04/
 
 * **ExportedEstimate.xlsx:** Excel descargado de Azure con la estimación de los precios y costes.
 
-* **Practica 04 - Desplegar un recurso real y medir su coste en Azure.pdf:** El documento principal con la explicación paso a paso de la práctica y los resultados.
+* **Practica 04 - Desplegar un recurso real y medir su coste en Azure.pdf y Practica 04 - Desplegar un recurso real y medir su coste en Azure.md:** Los documentos principales con la explicación paso a paso de la práctica y los resultados.
 
 * **vm-practica04-noelia24_key.pem:** El archivo de clave privada necesario para poder entrar a la máquina virtual desde nuestro equipo.
