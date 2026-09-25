@@ -1,6 +1,6 @@
-**Practica 05 - Roles y servicios de datos de Azure**
+# Practica 05 - Roles y servicios de datos de Azure
 
-### **Ejercicio 1 --- Clasifica las fuentes.**
+## **Ejercicio 1 --- Clasifica las fuentes.**
 
 Clasifica cada fuente como estructurada, semiestructurada o no estructurada y justifica tu respuesta:
 
@@ -22,7 +22,7 @@ Clasifica cada fuente como estructurada, semiestructurada o no estructurada y ju
 6. **Fotografías de los lineales tomadas por los reponedores.**
 - No estructurada: Al ser una imagen, sin esquema ni tabla, ni datos.
 
-### **Ejercicio 2 --- Elige el formato**
+## **Ejercicio 2 --- Elige el formato**
 
 Para cada escenario de Grupo Alimenta, elige el formato más adecuado y justifica la decisión:
 
@@ -41,7 +41,7 @@ Para cada escenario de Grupo Alimenta, elige el formato más adecuado y justific
 5. **Recepción de pedidos de compra con un gran proveedor que usa EDI.**
 - XML: Es el que se sigue usando siempre para conexiones EDI y sistemas antiguos de proveedores.
 
-### **Ejercicio 3 --- OLTP u OLAP**
+## **Ejercicio 3 --- OLTP u OLAP**
 
 Indica si cada necesidad corresponde a un sistema transaccional o analítico:
 
@@ -60,7 +60,7 @@ Indica si cada necesidad corresponde a un sistema transaccional o analítico:
 5. **Actualizar la dirección de entrega de un pedido online en curso.**
 - Transaccional: Es una escritura pequeña y puntual sobre un dato actual para gestionar un pedido en marcha.
 
-### **Ejercicio 4 --- ¿Qué rol es responsable?**
+## **Ejercicio 4 --- ¿Qué rol es responsable?**
 
 1. **El informe de ventas lleva dos días sin actualizarse porque ha fallado la carga nocturna.**
 - Ingeniero de datos: Es el que vigila que los datos se copien bien por la noche y arregla las cosas si algo peta.
@@ -86,7 +86,7 @@ Indica si cada necesidad corresponde a un sistema transaccional o analítico:
 8. **Dos departamentos presentan en el comité cifras distintas de "venta neta" para el mismo mes.**
 - Analytics Engineer: Es el que pone una regla única para que todo el mundo calcule las cosas igual y los números siempre cuadren.
 
-### **Ejercicio 5 : Investiga y arma un diagrama de arquitectura de capas (como el de la sección 8) con cada una de estas tecnologías:** 
+## **Ejercicio 5 : Investiga y arma un diagrama de arquitectura de capas (como el de la sección 8) con cada una de estas tecnologías:** 
 
 - **Databricks (no Azure Databricks).**
 
@@ -116,7 +116,7 @@ Indica si cada necesidad corresponde a un sistema transaccional o analítico:
 
 ![](./images/media/image9.png)
 
-### **Sección 10: Caso práctico --- Plataforma de datos de Grupo Alimenta**
+## **Sección 10: Caso práctico --- Plataforma de datos de Grupo Alimenta**
 
 1. **Clasificación. Clasifica cada fuente (estructurada, semiestructurada, no estructurada) e indica si es OLTP, fichero o stream.**
 
@@ -167,7 +167,7 @@ Indica si cada necesidad corresponde a un sistema transaccional o analítico:
 
 - El chat necesita leer las tablas de pedidos, clientes y productos. Como ingeniero, le exigiría que los datos estén actualizados y sin errores. Si hay retrasos en los datos, el chat dará información falsa al cliente y tendremos quejas.
 
-### **Sección 12: Repaso de conceptos** 
+## **Sección 12: Repaso de conceptos** 
 
 1. **Un fichero donde cada evento puede tener campos distintos y anidados es un ejemplo de dato:**
 a\) Estructurado **b) Semiestructurado** c) No estructurado d) Binario
