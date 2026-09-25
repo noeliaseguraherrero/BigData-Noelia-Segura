@@ -1,14 +1,14 @@
 # Practica 04 - Desplegar un recurso real y medir su coste en Azure
 
-- **Sección 1 --- Escenario**
+## Sección 1 --- Escenario
 
 Revisé las especificaciones del escenario y los requisitos para desplegar la máquina virtual.
 
-- **Sección 2 --- El servicio elegido: una máquina virtual Linux**
+## Sección 2 --- El servicio elegido: una máquina virtual Linux
 
 Analicé las opciones de optimización de costes como el escalado de recursos y el apagado automático.
 
-- **Sección 3 --- Estimar el coste antes de desplegar**
+## Sección 3 --- Estimar el coste antes de desplegar
 
 Calculé las estimaciones de costes en euros para los escenarios de 72 h, 36 h y 8 h en la Calculadora de Azure.
 
@@ -44,7 +44,7 @@ Calculé las estimaciones de costes en euros para los escenarios de 72 h, 36 h y
 
 <!-- -->
 
-- **Sección 4 --- Crear el Resource Group etiquetado**
+## Sección 4 --- Crear el Resource Group etiquetado
 
 Creé el grupo de recursos *rg-practica04-vm-alumno24* asignándole las 5 etiquetas obligatorias del proyecto.
 
@@ -56,7 +56,7 @@ Creé el grupo de recursos *rg-practica04-vm-alumno24* asignándole las 5 etique
 
 ![](./images/media/image23.png)
 
-- **Sección 5 --- Crear un Budget específico para el laboratorio**
+## Sección 5 --- Crear un Budget específico para el laboratorio
 
 Configuré un presupuesto (*Budget*) limitado al grupo de recursos con varias alertas.
 
@@ -72,7 +72,7 @@ Configuré un presupuesto (*Budget*) limitado al grupo de recursos con varias al
 
 ![](./images/media/image3.png)
 
-- **Sección 6 --- Desplegar la máquina virtual**
+## Sección 6 --- Desplegar la máquina virtual
 
 Configuré y desplegué la máquina virtual con su clave SSH tras ajustar la región permitida.
 
@@ -106,7 +106,7 @@ Configuré y desplegué la máquina virtual con su clave SSH tras ajustar la reg
 | **Precio por hora según tu estimación** | 0,04125 €/hora |
 | **Fecha y hora de creación** | 23/09/2026 -- 10:08 CEST |
 
-- **Sección 7 --- Verificar el etiquetado de todos los recursos**
+## Sección 7 --- Verificar el etiquetado de todos los recursos
 
 Comprobé el listado de recursos creados en el grupo y verifiqué cuáles generan coste y su etiquetado.
 
@@ -122,7 +122,7 @@ Comprobé el listado de recursos creados en el grupo y verifiqué cuáles genera
 | **vnet-denmarkeast-1** | Red virtual | Sí | No |
 | **vm-practica04-noelia24_key** | Clave SSH | Sí | No |
 
-- **Sección 8 --- Primera revisión en Cost Analysis**
+## Sección 8 --- Primera revisión en Cost Analysis
 
 Entré a Cost Analysis para revisar el gasto acumulado (0,12 €) y comprobar que el etiquetado y el presupuesto iban al día sin alertas.
 
@@ -179,7 +179,7 @@ Entré a Cost Analysis para revisar el gasto acumulado (0,12 €) y comprobar qu
 
 Sí, bastante bien. Aunque no pude poner el apagado automático al principio, el gasto va controlado (llevo solo 0,12 €). De momento no ha saltado ninguna alerta.
 
-- **Sección 9 --- Experimento: apagar no es lo mismo que desasignar**
+## Sección 9 --- Experimento: apagar no es lo mismo que desasignar
 
 Comprobé la diferencia entre apagar la máquina desde el sistema operativo y desasignarla directamente en Azure para detener el cobro.
 
@@ -215,7 +215,7 @@ Comprobé la diferencia entre apagar la máquina desde el sistema operativo y de
 
 <!-- -->
 
-- **Sección 10 --- Comparar estimación y coste real**
+## Sección 10 --- Comparar estimación y coste real
 
 Comparé los datos estimados iniciales con el coste real observado durante el uso de la máquina.
 
@@ -244,7 +244,7 @@ Comparé los datos estimados iniciales con el coste real observado durante el us
 
 <!-- -->
 
-- **Sección 11 --- Limpieza**
+## Sección 11 --- Limpieza
 
 Eliminé el grupo de recursos y el presupuesto para dejar el entorno limpio.
 
@@ -260,7 +260,7 @@ Eliminé el grupo de recursos y el presupuesto para dejar el entorno limpio.
 
 ![](./images/media/image9.png)
 
-- **Sección 12 --- Informe final**
+## Sección 12 --- Informe final
 
 Rellené el informe final con el resumen completo de los costes, los recursos y los resultados de la práctica.
 
@@ -278,7 +278,7 @@ Rellené el informe final con el resumen completo de los costes, los recursos y 
 | **Recursos eliminados** | rg-practica04-vm-alumno24 (VM, disco, IP, Virtual Network) y el presupuesto budget-practica04-VM-Noelia24 |
 | **Observaciones** | El uso de etiquetas asignó todo el gasto a Practica04 y no saltó ninguna alerta porque gastamos mucho menos del límite de 4,00 €. |
 
-- **Sección 13 --- Ejercicio final**
+## Sección 13 --- Ejercicio final
 
 Resolví el caso práctico de DataNova.
 
