@@ -19,5 +19,10 @@
 *   **Tecnologías:** Azure SQL Database, Azure Storage, Data Lake Gen2, Azure Files, Azure Cosmos DB (NoSQL), SQL, JSON.
 *   **Contenido principal:** Documento PDF y Markdown con la práctica paso a paso, scripts de prueba (JSON) y consultas SQL/NoSQL.
 
+### [Práctica 07: Caso de Estudio SonoraDB](./practica-07/)
+*   **Resumen:** Desarrollo integral de consultas SQL avanzadas y administración de bases de datos sobre el caso de estudio **SonoraDB** (plataforma de streaming musical). Abarca desde filtros básicos, manejo de nulos y funciones de agregación, hasta cruces complejos (`JOIN`, `Self Join`), uniones verticales (`UNION`), definición de esquemas DDL (`CREATE TABLE`, `ALTER TABLE`), restricciones de integridad y control de transacciones.
+*   **Tecnologías:** SQL Server 2022, SSMS (SQL Server Management Studio), T-SQL, DDL, DML, Transacciones.
+*   **Contenido principal:** Documento PDF y Markdown con los ejercicios paso a paso, diagrama entidad-relación de la base de datos, carpeta con los scripts `.sql` ejecutables y capturas de pantalla de los resultados.
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
