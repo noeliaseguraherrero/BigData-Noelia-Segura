@@ -1,0 +1,3 @@
+SELECT DISTINCT dispositivo
+FROM stg_reproducciones
+ORDER BY dispositivo
