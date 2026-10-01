@@ -24,5 +24,10 @@
 *   **Tecnologías:** SQL Server 2022, SSMS (SQL Server Management Studio), T-SQL, DDL, DML, Transacciones.
 *   **Contenido principal:** Documento PDF y Markdown con los ejercicios paso a paso, diagrama entidad-relación de la base de datos, carpeta con los scripts `.sql` ejecutables y capturas de pantalla de los resultados.
 
+### [Laboratorio 04 - DP-800: Configuración de herramientas asistidas por IA](./Laboratorio04-DP-800/)
+*   **Resumen:** Implementación y configuración de herramientas de desarrollo de bases de datos asistidas por inteligencia artificial. Abarca el aprovisionamiento de bases de datos Azure SQL, configuración de GitHub Copilot en Visual Studio Code, creación de archivos de instrucciones personalizadas (`copilot-instructions.md`), generación de procedimientos almacenados y vistas mediante prompts, explicación de código y optimización de consultas SQL.
+*   **Tecnologías:** Azure SQL Database, Visual Studio Code, GitHub Copilot, GitHub Copilot Chat, T-SQL, SQL Server (mssql).
+*   **Contenido principal:** Guía paso a paso en PDF y Markdown, carpeta de configuración `.github`, scripts de T-SQL (`.sql`) y capturas de pantalla de los resultados (`images/`).
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
