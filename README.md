@@ -29,5 +29,10 @@
 *   **Tecnologías:** Azure SQL Database, Visual Studio Code, GitHub Copilot, GitHub Copilot Chat, T-SQL, SQL Server (mssql).
 *   **Contenido principal:** Guía paso a paso en PDF y Markdown, carpeta de configuración `.github`, scripts de T-SQL (`.sql`) y capturas de pantalla de los resultados (`images/`).
 
+### [Laboratorio 05 - DP-800: Implementación de seguridad y cumplimiento en SQL](./Laboratorio05-DP-800/)
+*   **Resumen:** Implementación de medidas avanzadas de seguridad y cumplimiento normativo en bases de datos Azure SQL. Abarca el aprovisionamiento de la base de datos, inserción de datos sensibles, configuración de enmascaramiento dinámico de datos (Dynamic Data Masking) para ocultar información confidencial a usuarios sin privilegios, y la aplicación de seguridad a nivel de fila (Row-Level Security - RLS) basada en la región de ventas.
+*   **Tecnologías:** Microsoft Azure, Azure SQL Database, Visual Studio Code, T-SQL, Enmascaramiento Dinámico de Datos, Seguridad a Nivel de Fila (RLS).
+*   **Contenido principal:** Guía paso a paso en PDF y Markdown, scripts de T-SQL, y capturas de pantalla de los resultados y validaciones de seguridad (`images/`).
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
