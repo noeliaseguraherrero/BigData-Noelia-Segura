@@ -34,5 +34,10 @@
 *   **Tecnologías:** Microsoft Azure, Azure SQL Database, Visual Studio Code, T-SQL, Enmascaramiento Dinámico de Datos, Seguridad a Nivel de Fila (RLS).
 *   **Contenido principal:** Guía paso a paso en PDF y Markdown, scripts de T-SQL, y capturas de pantalla de los resultados y validaciones de seguridad (`images/`).
 
+### [Práctica 08: Subqueries, CTEs y Vistas en SQL Server](./practica-08/)
+*   **Resumen:** Desarrollo avanzado de consultas analíticas sobre **SonoraDB**, enfocándose en modularización de código, pipeline de transformación de datos y optimización. Incluye subconsultas (escalares, correlacionadas y anti-joins con `NOT EXISTS`), expresiones de tabla comunes (CTEs simples, encadenadas y recursivas para jerarquías y árboles de géneros), control de transacciones, uso de `WITH CHECK OPTION`, blindaje con `SCHEMABINDING`, vistas indizadas y la construcción de la capa de BI (`vw_bi_*`) para integración con Power BI.
+*   **Tecnologías:** SQL Server 2025 / 2022, SSMS (SQL Server Management Studio), T-SQL, CTEs Recursivas, Vistas Indizadas (`NOEXPAND`), `SCHEMABINDING`, `WITH CHECK OPTION`.
+*   **Contenido principal:** Documento fuente en Markdown, guía completa en PDF con resolución detallada y capturas de pantalla de resultados, carpeta de imágenes (`images/`) y capa completa de vistas para cuadro de mando.
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
