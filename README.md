@@ -39,5 +39,10 @@
 *   **Tecnologías:** SQL Server 2025 / 2022, SSMS (SQL Server Management Studio), T-SQL, CTEs Recursivas, Vistas Indizadas (`NOEXPAND`), `SCHEMABINDING`, `WITH CHECK OPTION`.
 *   **Contenido principal:** Documento fuente en Markdown, guía completa en PDF con resolución detallada y capturas de pantalla de resultados, carpeta de imágenes (`images/`) y capa completa de vistas para cuadro de mando.
 
+### [Laboratorio 06 - DP-800: Optimización del Rendimiento de Bases de Datos](./Laboratorio06-DP-800/)
+*   **Resumen:** Diagnóstico y optimización del rendimiento en Azure SQL Database mediante herramientas avanzadas. Abarca el aprovisionamiento con datos de muestra (80,000 pedidos), activación y análisis con Query Store, identificación de lecturas lógicas y creación de índices de cobertura no agrupados, identificación de consultas costosas vía DMVs, detección y mitigación de regresiones de plan (*Parameter Sniffing*) mediante *Force Plan*, control de concurrencia con *Query Store Hints* (`MAXDOP 1`) y diagnóstico/resolución de bloqueos y transacciones huérfanas.
+*   **Tecnologías:** Azure SQL Database (Hyperscale Serverless), SSMS (SQL Server Management Studio), T-SQL, Query Store (*Force Plan*, *Hints*), DMVs (`sys.dm_exec_requests`, `sys.dm_db_missing_index_*`).
+*   **Contenido principal:** Documento fuente en Markdown (`lab06.md`), memoria técnica en PDF y DOCX, carpeta de capturas de pantalla (`images/`) y scripts de diagnóstico y forzado de planes.
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
