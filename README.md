@@ -44,5 +44,10 @@
 *   **Tecnologías:** Azure SQL Database (Hyperscale Serverless), SSMS (SQL Server Management Studio), T-SQL, Query Store (*Force Plan*, *Hints*), DMVs (`sys.dm_exec_requests`, `sys.dm_db_missing_index_*`).
 *   **Contenido principal:** Documento fuente en Markdown (`lab06.md`), memoria técnica en PDF y DOCX, carpeta de capturas de pantalla (`images/`) y scripts de diagnóstico y forzado de planes.
 
+### [Laboratorio 07 - DP-800: Implementación de CI/CD para Proyectos de Bases de Datos SQL](./Laboratorio07-DP-800/)
+-   **Resumen:** Implementación de un flujo completo de integración y despliegue continuo (CI/CD) para bases de datos utilizando Azure SQL Database y GitHub Actions. Abarca el aprovisionamiento de bases de datos Azure SQL, configuración del entorno de desarrollo con Git, creación y estructuración de proyectos de bases de datos SQL (`sqlproj`), compilación local de artefactos `.dacpac`, configuración de secretos en GitHub y automatización de despliegues mediante canalizaciones.
+-   **Tecnologías:** Microsoft Azure, Azure SQL Database, Visual Studio Code, Git, GitHub Actions, .NET SDK, SQL Server Database Projects (`.sqlproj`).
+-   **Contenido principal:** Guía paso a paso en documento Markdown (`.md`), versión en PDF de los pasos con sus respectivas capturas de verificación, y carpeta con las capturas de los pasos realizados (`media/`).
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
