@@ -59,5 +59,10 @@
 -   **Tecnologías:** Microsoft Azure, SQL Server, Data API Builder (DAB CLI), .NET SDK, REST, GraphQL, JSON.
 -   **Contenido principal:** Guía paso a paso en documento Markdown (`.md`), memoria técnica en PDF con los enunciados y capturas de pantalla de la solución, y la carpeta de recursos gráficos (`imagenes/`).
 
+### [Práctica 11: Implementación de Modelo Data Vault en SQL Server](./practica-11/)
+-   **Resumen:** Diseño e implementación práctica de una arquitectura **Data Vault** en SQL Server 2025. Abarca desde la capa Stage y la creación de Hubs, Satellites y Links en el Raw Vault con control histórico de versiones, hasta la construcción del Business Vault y vistas de consumo en el Data Mart, incluyendo rutinas de carga incremental.
+-   **Tecnologías:** SQL Server 2025, SSMS (SQL Server Management Studio), T-SQL, Arquitectura Data Vault (Hub, Satellite, Link), Business Vault, Data Mart.
+-   **Contenido principal:** Documento PDF con los enunciados y capturas de pantalla, archivo de origen, scripts T-SQL ejecutables y carpeta con capturas de resultados.
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
