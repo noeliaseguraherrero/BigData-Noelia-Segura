@@ -49,5 +49,10 @@
 -   **Tecnologías:** Microsoft Azure, Azure SQL Database, Visual Studio Code, Git, GitHub Actions, .NET SDK, SQL Server Database Projects (`.sqlproj`).
 -   **Contenido principal:** Guía paso a paso en documento Markdown (`.md`), versión en PDF de los pasos con sus respectivas capturas de verificación, y carpeta con las capturas de los pasos realizados (`media/`).
 
+### [Práctica 10: CTAS, Tablas Temporales, Procedimientos Almacenados y Triggers](./practica-10/)
+-   **Resumen:** Creación y gestión avanzada de objetos y lógica de programación en SQL Server utilizando el caso de estudio **SonoraDB**. Abarca la clonación de datos con CTAS, el manejo de tablas temporales locales y globales (`#` y `##`), variables de tabla, el desarrollo modular mediante procedimientos almacenados con control de transacciones y manejo de errores (`TRY...CATCH`), y la automatización con triggers de filas (`inserted` / `deleted`), `INSTEAD OF` y triggers DDL a nivel de base de datos.
+-   **Tecnologías:** SQL Server, SSMS (SQL Server Management Studio), T-SQL, CTAS, Tablas Temporales, Stored Procedures, Triggers DDL y DML.
+-   **Contenido principal:** Documento en Markdown y PDF con la resolución de los ejercicios paso a paso, explicaciones detalladas, scripts ejecutables y la carpeta `media/` con todas las capturas de pantalla de la ejecución y salida de las consultas.
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
