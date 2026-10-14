@@ -9,7 +9,7 @@ El equipo de catálogo va a corregir a mano varios nombres de artistas.
 Antes de que empiece, crea una copia completa de artistas en la tabla
 artistas_copia y comprueba cuántas filas tiene.
 
-![](media\media\image43.png)
+![](media/media/image43.png)
 
 -   **Ejercicio 2**
 
@@ -19,7 +19,7 @@ para su equipo. Crea la tabla usuarios_latam con el identificador, el
 nombre de usuario, el país y el plan. No incluyas el email ni la fecha
 de alta. Consulta el resultado ordenado por país y nombre de usuario.
 
-![](media\media\image37.png)
+![](media/media/image37.png)
 
 -   **Ejercicio 3**
 
@@ -32,7 +32,7 @@ Responde además, sin ejecutar nada: ¿podrías insertar dos veces una fila
 con usuario_id = 1 en stg_usuarios_2309? ¿Y una fila con el email a
 NULL?
 
-![](media\media\image15.png)
+![](media/media/image15.png)
 
 -   **Ejercicio 4**
 
@@ -43,7 +43,7 @@ tipo Anuncio. Escribe el script de forma que pueda ejecutarse dos veces
 seguidas sin error y compruébalo. Consulta el resultado ordenado por
 identificador.
 
-![](media\media\image48.png)
+![](media/media/image48.png)
 
 -   **Ejercicio 5**
 
@@ -75,7 +75,7 @@ columnas pais_usuario, pais_artista y reproducciones. Muestra las 5
 combinaciones con más reproducciones, desempatando por país del usuario
 y país del artista.
 
-![](media\media\image16.png)
+![](media/media/image16.png)
 
 -   **Ejercicio 6**
 
@@ -93,11 +93,11 @@ playlists por duración. Crea la tabla canciones_ficha con:
 Comprueba los tipos creados con INFORMATION_SCHEMA.COLUMNS y cuenta las
 canciones de cada categoría.
 
-![](media\media\image24.png)
+![](media/media/image24.png)
 
-![](media\media\image19.png)
+![](media/media/image19.png)
 
-![](media\media\image23.png)
+![](media/media/image23.png)
 
 -   **Ejercicio 7**
 
@@ -118,7 +118,7 @@ Después registra la primera revisión: Galaxia Dembow pasa a estado
 Revisado: apta para portada, revisada por Carmen Lozano el 23/09/2026.
 Consulta la tabla ordenada por fecha de lanzamiento.
 
-![](media\media\image20.png)
+![](media/media/image20.png)
 
 -   **Ejercicio 8**
 
@@ -130,7 +130,7 @@ nombre del género del que cuelga el género de la canción). Después,
 usando solo la tabla nueva, cuenta las canciones por genero_padre, de
 mayor a menor y, en caso de empate, por nombre.
 
-![](media\media\image40.png)
+![](media/media/image40.png)
 
 -   **Ejercicio 9**
 
@@ -143,9 +143,9 @@ escuchados) y anuncios. Calcula los tres recuentos en una CTE y crea la
 tabla a partir de ella. Consulta el resultado ordenado por
 identificador.
 
-![](media\media\image38.png)
+![](media/media/image38.png)
 
-![](media\media\image27.png)
+![](media/media/image27.png)
 
 -   **Ejercicio 10**
 
@@ -159,7 +159,7 @@ a\) Cuenta los empleados de cada nivel.\
 b) Lista, con LIKE sobre la ruta, a Raúl Benet y a todas las personas
 que dependen de él, ordenadas por nivel y nombre.
 
-![](media\media\image12.png)
+![](media/media/image12.png)
 
 -   **Ejercicio 11**
 
@@ -170,7 +170,7 @@ UNION ALL los usuarios y los artistas, con tres columnas: pais, tipo
 la tabla nueva, obtén por cada país cuántos usuarios y cuántos artistas
 hay, ordenando por número de usuarios de mayor a menor y por país.
 
-![](media\media\image31.png)
+![](media/media/image31.png)
 
 -   ### **Ejercicio 12**
 
@@ -184,7 +184,7 @@ plan Premium y, antes de deshacer, escribe una consulta que compare la
 foto con el recuento actual y muestre solo los planes cuya cifra ha
 cambiado.
 
-![](media\media\image47.png)
+![](media/media/image47.png)
 
 -   ### **Ejercicio 13**
 
@@ -205,9 +205,9 @@ script re-ejecutable que:
 Ejecuta el script completo dos veces y consulta el ranking ordenado por
 reproducciones de mayor a menor y por nombre de artista.
 
-![](media\media\image46.png)
+![](media/media/image46.png)
 
-![](media\media\image45.png)
+![](media/media/image45.png)
 
 -   **Temp Tables**
 
@@ -220,7 +220,7 @@ identificador, su título, el nombre del artista y la fecha de
 lanzamiento. Después, consulta sobre ella cuántos lanzamientos tiene
 cada artista, ordenados de más a menos y, en caso de empate, por nombre.
 
-![](media\media\image18.png)
+![](media/media/image18.png)
 
 -   ### **Ejercicio 2**
 
@@ -232,7 +232,7 @@ SELECT. Consulta cuántos usuarios de pago hay por país, de más a menos y
 por país en caso de empate. Por último, ejecuta de nuevo solo el INSERT
 y explica qué ocurre.
 
-![](media\media\image30.png)
+![](media/media/image30.png)
 
 -   ### **Ejercicio 3**
 
@@ -255,7 +255,7 @@ pueda ejecutar todas las veces que haga falta. Responde también: si Hugo
 abre una ventana nueva y ejecuta allí el script original, sin corregir,
 ¿falla la primera vez?
 
-![](media\media\image41.png)
+![](media/media/image41.png)
 
 -   ### **Ejercicio 4**
 
@@ -284,7 +284,7 @@ reproducción válida, por orden alfabético.
 
 c\) Usuarios que no tienen ninguna reproducción válida, con su plan.
 
-![](media\media\image50.png)
+![](media/media/image50.png)
 
 -   ### **Ejercicio 6**
 
@@ -297,7 +297,7 @@ tabla del Ejemplo 1; si ya no existe en tu sesión, vuelve a crearla),
 los minutos con un decimal, la tarifa y el importe con dos decimales por
 plan. Ordena por importe de mayor a menor.
 
-![](media\media\image6.png)
+![](media/media/image6.png)
 
 -   ### **Ejercicio 7**
 
@@ -311,7 +311,7 @@ por formato en caso de empate. Después borra de \#catalogo las canciones
 cortas y comprueba cuántas filas quedan en \#catalogo y cuántas en
 canciones.
 
-![](media\media\image35.png)
+![](media/media/image35.png)
 
 -   ### **Ejercicio 8**
 
@@ -330,7 +330,7 @@ a\) ¿Qué le ocurre a la consulta de Nuria si cierras la primera ventana?
 b\) ¿Por qué no sería buena idea incluir en esta tabla el email de los
 oyentes de cada artista?
 
-![](media\media\image49.png)
+![](media/media/image49.png)
 
 -   ### **Ejercicio 9**
 
@@ -338,7 +338,7 @@ Finanzas está simulando una subida de precio del plan Premium. Sin
 ejecutarlo, indica qué devuelven las dos consultas finales de este
 script. Después ejecútalo completo, de una vez, para comprobarlo.
 
-![](media\media\image17.png)
+![](media/media/image17.png)
 
 -   ### **Ejercicio 10**
 
@@ -357,7 +357,7 @@ b\) ¿Cuántas reproducciones válidas (de todo el histórico) y cuántos
 minutos, con un decimal, tiene cada género principal? Ordena por
 reproducciones de mayor a menor.
 
-![](media\media\image32.png)
+![](media/media/image32.png)
 
 -   ### **Ejercicio 11**
 
@@ -368,7 +368,7 @@ sin duplicados exactos, comprueba que no queda ningún cancion_id
 repetido y descarta las canciones que ya existen en el catálogo. Muestra
 lo que queda, ordenado por identificador.
 
-![](media\media\image39.png)
+![](media/media/image39.png)
 
 -   ### **Ejercicio 12**
 
@@ -387,7 +387,7 @@ Después carga las canciones limpias en canciones dentro de una
 transacción, comprueba cuántas canciones hay en el catálogo y deshaz la
 transacción para conservar el punto de partida.
 
-![](media\media\image52.png)
+![](media/media/image52.png)
 
 -   **Stored Procedures**
 
@@ -398,7 +398,7 @@ Crea el procedimiento dbo.usp_usuarios_por_plan, sin parámetros, que
 devuelva el plan y el número de usuarios, ordenado de más a menos.
 Ejecútalo.
 
-![](media\media\image51.png)
+![](media/media/image51.png)
 
 -   ### **Ejercicio 2**
 
@@ -412,7 +412,7 @@ Después ejecútalo para Los Planetas, que no está en el catálogo. ¿Qué
 devuelve? ¿Es fácil distinguir, desde fuera, entre \"el artista no
 existe\" y \"el artista existe y no tiene canciones\"?
 
-![](media\media\image28.png)
+![](media/media/image28.png)
 
 -   ### **Ejercicio 3**
 
@@ -421,7 +421,7 @@ al procedimiento dbo.usp_top_canciones tal como quedó en el Ejemplo 4
 (parámetros \@desde, \@hasta, \@top = 3 y \@plan = NULL, en ese orden).
 Después ejecútalas de una en una para comprobarlo.
 
-![](media\media\image8.png)
+![](media/media/image8.png)
 
 -   ### **Ejercicio 4**
 
@@ -434,7 +434,7 @@ fecha, ordenados por fecha de alta y nombre de usuario.
 Ejecútalo para las altas desde el 01/01/2026, primero sin país y después
 solo para España.
 
-![](media\media\image33.png)
+![](media/media/image33.png)
 
 -   ### **Ejercicio 5**
 
@@ -449,7 +449,7 @@ Llámalo para alexbeats y muestra las dos variables. Después llámalo para
 vale_indie y para un usuario que no existe, fantasma. ¿Se puede
 distinguir un caso del otro?
 
-![](media\media\image25.png)
+![](media/media/image25.png)
 
 -   ### **Ejercicio 6**
 
@@ -473,7 +473,7 @@ vale_indie y fantasma, recogiendo el código de retorno.
 > Después de un ELSE se puede escribir otro IF. Así se encadenan más de
 > dos casos.
 >
-> ![](media\media\image13.png)
+> ![](media/media/image13.png)
 
 -   ### **Ejercicio 7**
 
@@ -490,7 +490,7 @@ variable de tabla ordenada por día.
 
 Ejecútalo del 20/09/2026 al 25/09/2026 (este último, sin incluir).
 
-![](media\media\image29.png)
+![](media/media/image29.png)
 
 -   **Ejercicio 8**
 
@@ -526,7 +526,7 @@ el género Synthwave; Aurora Boreal (ES) con el género House; y otra vez
 la segunda llamada. Al terminar, borra el artista creado para conservar
 el punto de partida.
 
-![](media\media\image10.png)
+![](media/media/image10.png)
 
 -   ### **Ejercicio 10**
 
@@ -551,7 +551,7 @@ d\) Tramita la baja de pau.synth con el motivo Solicitud del usuario y
 cuenta por última vez. Después ejecuta otra vez el script del punto de
 partida.
 
-![](media\media\image34.png)
+![](media/media/image34.png)
 
 -   ### **Ejercicio 11**
 
@@ -577,7 +577,7 @@ Consulta las dos últimas filas del log.
 Responde además: sin la transacción, ¿qué verían los cuadros de mando si
 el INSERT fallara justo después del DELETE?
 
-![](media\media\image3.png)
+![](media/media/image3.png)
 
 -   ### **Ejercicio 12**
 
@@ -647,9 +647,9 @@ Ejecútalo dos veces y consulta las dos últimas filas del log, los
 rechazos y el número de usuarios. Al terminar, borra los usuarios
 cargados (usuario_id \> 10).
 
-![](media\media\image44.png)
+![](media/media/image44.png)
 
-![](media\media\image14.png)
+![](media/media/image14.png)
 
 -   **Triggers**
 
@@ -669,7 +669,7 @@ Boreal (identificador 10, ES, género 11) y a Trío Magnético
 Para terminar, borra a los dos artistas. ¿Cambia algo en altas_artistas?
 ¿Por qué? Después borra el trigger.
 
-![](media\media\image21.png)
+![](media/media/image21.png)
 
 -   ### **Ejercicio 2**
 
@@ -735,7 +735,7 @@ Crea el trigger dbo.trg_empleados_historial_puestos, que anote una fila
 por cada empleado cuyo puesto cambie **de verdad**. Pruébalo con estas
 tres instrucciones y consulta el historial ordenado por empleado_id:
 
-![](media\media\image7.png)
+![](media/media/image7.png)
 
 -   ### **Ejercicio 5**
 
@@ -760,7 +760,7 @@ resultado sobre mantener totales con triggers.
 
 Al terminar, borra el trigger y la tabla dbo.contador_canciones.
 
-![](media\media\image22.png)
+![](media/media/image22.png)
 
 -   ### **Ejercicio 6**
 
@@ -775,9 +775,9 @@ nombre que tenía en las bajas.
 Pruébalo con estas cuatro instrucciones, en este orden, y consulta la
 auditoría ordenada por operacion y artista_id:
 
-![](media\media\image4.png)
+![](media/media/image4.png)
 
-![](media\media\image11.png)
+![](media/media/image11.png)
 
 -   ### **Ejercicio 7**
 
@@ -791,7 +791,7 @@ usuario.
 Pruébalo con estas tres inserciones, de una en una, y cuenta las filas
 de reproducciones después de cada una:
 
-![](media\media\image9.png)
+![](media/media/image9.png)
 
 -   ### **Ejercicio 8**
 
@@ -844,7 +844,7 @@ reproducción falla y se rechaza. Pero la tercera inserción del artista
 11 se ejecuta y se guarda perfectamente. Por tanto, al final quedan
 ambos artistas guardados (10 artistas).
 
-![](media\media\image26.png)
+![](media/media/image26.png)
 
 -   ### **Ejercicio 10**
 
@@ -869,9 +869,9 @@ Puedes dar por hecho que un mismo lote no trae el mismo email dos veces.
 c\) Repite el primer lote. Después inserta este segundo lote y consulta
 las dos tablas, ordenadas por email:
 
-![](media\media\image1.png)
+![](media/media/image1.png)
 
-![](media\media\image2.png)
+![](media/media/image2.png)
 
 -   ### **Ejercicio 11**
 
@@ -890,9 +890,9 @@ crear una vista en SonoraDB?
 c\) Borra el trigger. Recuerda que un trigger de base de datos se borra
 indicando ON DATABASE.
 
-![](media\media\image36.png)
+![](media/media/image36.png)
 
-![](media\media\image42.png)
+![](media/media/image42.png)
 
 -   ### **Ejercicio 12**
 
@@ -922,4 +922,4 @@ de un mantenimiento como este.
 Al terminar, borra las reproducciones de prueba (reproduccion_id \> 43)
 y el trigger.
 
-![](media\media\image5.png)
+![](media/media/image5.png)
