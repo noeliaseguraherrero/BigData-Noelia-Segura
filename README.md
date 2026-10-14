@@ -54,5 +54,10 @@
 -   **Tecnologías:** SQL Server, SSMS (SQL Server Management Studio), T-SQL, CTAS, Tablas Temporales, Stored Procedures, Triggers DDL y DML.
 -   **Contenido principal:** Documento en Markdown y PDF con la resolución de los ejercicios paso a paso, explicaciones detalladas, scripts ejecutables y la carpeta `media/` con todas las capturas de pantalla de la ejecución y salida de las consultas.
 
+### [Laboratorio 08 - DP-800: Integración de soluciones SQL con servicios de Azure (Data API Builder)](./Laboratorio08-DP-800/)
+-   **Resumen:** Configuración y despliegue de Data API Builder (DAB) para exponer bases de datos relacionales en Azure SQL / SQL Server como APIs modernas (REST y GraphQL). Abarca la creación de una base de datos de ejemplo con tablas y vistas, instalación y uso de la DAB CLI, definición de configuraciones iniciales, establecimiento de mapeos de campos y relaciones bidireccionales, adición de vistas como entidades de solo lectura, y pruebas de funcionamiento local.
+-   **Tecnologías:** Microsoft Azure, SQL Server, Data API Builder (DAB CLI), .NET SDK, REST, GraphQL, JSON.
+-   **Contenido principal:** Guía paso a paso en documento Markdown (`.md`), memoria técnica en PDF con los enunciados y capturas de pantalla de la solución, y la carpeta de recursos gráficos (`imagenes/`).
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
