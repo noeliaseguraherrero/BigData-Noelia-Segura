@@ -64,5 +64,10 @@
 -   **Tecnologías:** SQL Server 2025, SSMS (SQL Server Management Studio), T-SQL, Arquitectura Data Vault (Hub, Satellite, Link), Business Vault, Data Mart.
 -   **Contenido principal:** Documento PDF con los enunciados y capturas de pantalla, archivo de origen, scripts T-SQL ejecutables y carpeta con capturas de resultados.
 
+### [Laboratorio 09 - DP-800: Generación y actualización de embeddings en Azure SQL Database](./Laboratorio09-DP-800/)
+-   **Resumen:** Implementación de capacidades de Inteligencia Artificial y búsqueda semántica directamente en bases de datos relacionales. Abarca el aprovisionamiento de Azure SQL Database con datos de muestra (AdventureWorksLT), configuración de proyectos en Microsoft Foundry e implementación de modelos de OpenAI (`gpt-5.4-mini` y `text-embedding-3-small`), establecimiento de acceso seguro mediante identidades administradas, creación de tablas vectoriales y generación de embeddings en lotes usando T-SQL, validación de búsqueda por similitud con `VECTOR_DISTANCE`, y gestión del mantenimiento de vectores obsoletos.
+-   **Tecnologías:** Microsoft Azure, Azure SQL Database (Hyperscale Serverless), Microsoft Foundry, Azure OpenAI, T-SQL, Vectores (`VECTOR(1536)`), Identidades Administradas.
+-   **Contenido principal:** Guía paso a paso en documento Markdown (`.md`), memoria técnica en PDF (`DP-800 Lab 09 - Generate and update embeddings in Azure SQL Database.pdf`) con los pasos y capturas de evidencia, y la carpeta `imagenes/` con los recursos gráficos del proceso.
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*
