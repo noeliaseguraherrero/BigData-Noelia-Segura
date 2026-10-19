@@ -49,5 +49,25 @@
 -   **Tecnologías:** Microsoft Azure, Azure SQL Database, Visual Studio Code, Git, GitHub Actions, .NET SDK, SQL Server Database Projects (`.sqlproj`).
 -   **Contenido principal:** Guía paso a paso en documento Markdown (`.md`), versión en PDF de los pasos con sus respectivas capturas de verificación, y carpeta con las capturas de los pasos realizados (`media/`).
 
+### [Práctica 10: CTAS, Tablas Temporales, Procedimientos Almacenados y Triggers](./practica-10/)
+-   **Resumen:** Creación y gestión avanzada de objetos y lógica de programación en SQL Server utilizando el caso de estudio **SonoraDB**. Abarca la clonación de datos con CTAS, el manejo de tablas temporales locales y globales (`#` y `##`), variables de tabla, el desarrollo modular mediante procedimientos almacenados con control de transacciones y manejo de errores (`TRY...CATCH`), y la automatización con triggers de filas (`inserted` / `deleted`), `INSTEAD OF` y triggers DDL a nivel de base de datos.
+-   **Tecnologías:** SQL Server, SSMS (SQL Server Management Studio), T-SQL, CTAS, Tablas Temporales, Stored Procedures, Triggers DDL y DML.
+-   **Contenido principal:** Documento en Markdown y PDF con la resolución de los ejercicios paso a paso, explicaciones detalladas, scripts ejecutables y la carpeta `media/` con todas las capturas de pantalla de la ejecución y salida de las consultas.
+
+### [Laboratorio 08 - DP-800: Integración de soluciones SQL con servicios de Azure (Data API Builder)](./Laboratorio08-DP-800/)
+-   **Resumen:** Configuración y despliegue de Data API Builder (DAB) para exponer bases de datos relacionales en Azure SQL / SQL Server como APIs modernas (REST y GraphQL). Abarca la creación de una base de datos de ejemplo con tablas y vistas, instalación y uso de la DAB CLI, definición de configuraciones iniciales, establecimiento de mapeos de campos y relaciones bidireccionales, adición de vistas como entidades de solo lectura, y pruebas de funcionamiento local.
+-   **Tecnologías:** Microsoft Azure, SQL Server, Data API Builder (DAB CLI), .NET SDK, REST, GraphQL, JSON.
+-   **Contenido principal:** Guía paso a paso en documento Markdown (`.md`), memoria técnica en PDF con los enunciados y capturas de pantalla de la solución, y la carpeta de recursos gráficos (`imagenes/`).
+
+### [Práctica 11: Implementación de Modelo Data Vault en SQL Server](./practica-11/)
+-   **Resumen:** Diseño e implementación práctica de una arquitectura **Data Vault** en SQL Server 2025. Abarca desde la capa Stage y la creación de Hubs, Satellites y Links en el Raw Vault con control histórico de versiones, hasta la construcción del Business Vault y vistas de consumo en el Data Mart, incluyendo rutinas de carga incremental.
+-   **Tecnologías:** SQL Server 2025, SSMS (SQL Server Management Studio), T-SQL, Arquitectura Data Vault (Hub, Satellite, Link), Business Vault, Data Mart.
+-   **Contenido principal:** Documento PDF con los enunciados y capturas de pantalla, archivo de origen, scripts T-SQL ejecutables y carpeta con capturas de resultados.
+
+### [Laboratorio 09 - DP-800: Generación y actualización de embeddings en Azure SQL Database](./Laboratorio09-DP-800/)
+-   **Resumen:** Implementación de capacidades de Inteligencia Artificial y búsqueda semántica directamente en bases de datos relacionales. Abarca el aprovisionamiento de Azure SQL Database con datos de muestra (AdventureWorksLT), configuración de proyectos en Microsoft Foundry e implementación de modelos de OpenAI (`gpt-5.4-mini` y `text-embedding-3-small`), establecimiento de acceso seguro mediante identidades administradas, creación de tablas vectoriales y generación de embeddings en lotes usando T-SQL, validación de búsqueda por similitud con `VECTOR_DISTANCE`, y gestión del mantenimiento de vectores obsoletos.
+-   **Tecnologías:** Microsoft Azure, Azure SQL Database (Hyperscale Serverless), Microsoft Foundry, Azure OpenAI, T-SQL, Vectores (`VECTOR(1536)`), Identidades Administradas.
+-   **Contenido principal:** Guía paso a paso en documento Markdown (`.md`), memoria técnica en PDF (`DP-800 Lab 09 - Generate and update embeddings in Azure SQL Database.pdf`) con los pasos y capturas de evidencia, y la carpeta `imagenes/` con los recursos gráficos del proceso.
+
 ---
 *Repositorio actualizado y gestionado por Noelia Segura.*

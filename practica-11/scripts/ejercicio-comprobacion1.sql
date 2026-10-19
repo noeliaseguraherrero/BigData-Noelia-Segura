@@ -1,0 +1,1 @@
+SELECT * FROM dbo.Vista_Mart_Ventas ORDER BY VentaID;
