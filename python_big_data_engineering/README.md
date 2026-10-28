@@ -1,6 +1,6 @@
 # Python para Big Data Engineering
 
-**Alumno:** Nombre Apellido
+**Alumno:** Noelia Segura Herrero
 
 ## Preparar el entorno
 
