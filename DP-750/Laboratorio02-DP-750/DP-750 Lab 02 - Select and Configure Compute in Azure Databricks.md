@@ -5,8 +5,7 @@
   Workspace mediante Import \> File para asegurar que se reconociera
   como notebook ejecutable.
 
-![](images/media/image1.png){width="6.267716535433071in"
-height="3.1944444444444446in"}
+![](images/media/image1.png)
 
 **Incidencia:** La suscripción de Azure no disponía de cuota suficiente
 de núcleos (vCPU) para aprovisionar el clúster all-purpose requerido,
