@@ -19,11 +19,6 @@ DP-750 Lab 07 - Ingest Data into Unity Catalog/
 ├── DP-750 Lab 07 - Ingest Data into Unity Catalog.md
 ├── DP-750 Lab 07 - Ingest Data into Unity Catalog.pdf
 └── media/
-    ├── evidence_01_volume_setup.png
-    ├── evidence_02_pyspark_batch_load.png
-    ├── evidence_03_copy_into_idempotency.png
-    ├── evidence_04_silver_ctas_summary.png
-    └── evidence_05_autoloader_stream.png
 ```
 
 ---

@@ -17,10 +17,6 @@ DP-750 Lab 06 - Design and implement data modeling with Azure Databricks/
 ├── DP-750 Lab 06 - Design and implement data modeling with Azure Databricks.md
 ├── DP-750 Lab 06 - Design and implement data modeling with Azure Databricks.pdf
 └── media/
-    ├── evidence_01_catalog_tables.png
-    ├── evidence_02_scd2_merge.png
-    ├── evidence_03_cdf_audit.png
-    └── evidence_04_time_travel_restore.png
 ```
 
 ---

@@ -20,12 +20,6 @@ Lab 08_ Cleanse, transform, and load data into Unity Catalog/
 ├── Lab 08_ Cleanse, transform, and load data into Unity Catalog.md
 ├── Lab 08_ Cleanse, transform, and load data into Unity Catalog.pdf
 └── media/
-    ├── evidence_01_data_profiling.png
-    ├── evidence_02_typed_tables_decimal.png
-    ├── evidence_03_complex_types.png
-    ├── evidence_04_deduplication_null_handling.png
-    ├── evidence_05_joins_agents_sales.png
-    └── evidence_06_pivot_unpivot_results.png
 ```
 
 ---
