@@ -1,0 +1,8 @@
+# Claves y credenciales
+*.pem
+*.key
+*.ppk
+*.pfx
+.env
+.env.*
+id_rsa*

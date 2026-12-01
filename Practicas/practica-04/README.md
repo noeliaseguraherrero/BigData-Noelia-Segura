@@ -8,7 +8,7 @@ En esta práctica se ha llevado a cabo el despliegue de una máquina virtual en 
 ## Entornos y Tecnologías Utilizados
 * **Proveedor Cloud:** Microsoft Azure.
 * **Recurso Desplegado:** Máquina Virtual (Linux/Ubuntu).
-* **Autenticación:** Clave privada SSH (`.pem`).
+* **Autenticación:** Clave privada SSH (clave `.pem`, no incluida en el repositorio por seguridad).
 * **Herramientas adicionales:** Calculadora de costes de Azure (exportación a Excel) y cliente SSH.
 
 ---
@@ -21,8 +21,7 @@ practica-04/
 ├── ExportedEstimate.xlsx
 ├── README.md
 ├── Practica 04 - Desplegar un recurso real y medir su coste en Azure.pdf
-├── Practica 04 - Desplegar un recurso real y medir su coste en Azure.md
-└── vm-practica04-noelia24_key.pem
+└── Practica 04 - Desplegar un recurso real y medir su coste en Azure.md
 ```
 ## Contenido de los archivos
 * **images/:** Carpeta con las fotos/capturas de pantalla de todos los pasos que fuimos haciendo.
@@ -31,4 +30,3 @@ practica-04/
 
 * **Practica 04 - Desplegar un recurso real y medir su coste en Azure.pdf y Practica 04 - Desplegar un recurso real y medir su coste en Azure.md:** Los documentos principales con la explicación paso a paso de la práctica y los resultados.
 
-* **vm-practica04-noelia24_key.pem:** El archivo de clave privada necesario para poder entrar a la máquina virtual desde nuestro equipo.
