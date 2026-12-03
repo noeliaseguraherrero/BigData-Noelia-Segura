@@ -25,3 +25,5 @@ Prácticas de clase de la asignatura de **Big Data**. Cada práctica tiene su pr
 | [25](./practica-25/) | ETL en Databricks con arquitectura Medallion y dashboard en Power BI. |
 | [26](./practica-26/) | Lakehouse Medallion con Power BI y Machine Learning en PySpark. |
 | [27](./practica-27/) | Structured Streaming en PySpark. |
+| [28](./practica-28/) | Structured Streaming con Apache Kafka y optimización de jobs en PySpark. |
+| [29](./practica-29/) | Caso práctico Mercavía en PySpark: agregaciones, streaming, Kafka y optimización. |
